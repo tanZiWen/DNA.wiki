@@ -9,5 +9,5 @@ class A : FunctionCode
         return 1;
     }
 }</code></pre>
-opcode: 00C56B51616C7566
-result: 1
+<pre><code>opcode: 00C56B51616C7566</code></pre>
+<pre><code>result: 1</code></pre>
