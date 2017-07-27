@@ -58,4 +58,27 @@
 10. AntShares.Input.GetIndex
 11. AntShares.Output.GetAssetId
 12. AntShares.Output.GetValue
-13. 
+13. AntShares.Output.GetScriptHash
+* 账户类 API：
+1. AntShares.Account.GetScriptHash
+2. AntShares.Account.GetBalance
+* 资产类 API：
+1. AntShares.Asset.GetAssetId
+2. AntShares.Asset.GetAssetType
+3. AntShares.Asset.GetAssetType
+4. AntShares.Asset.GetAmount
+5. AntShares.Asset.GetAvailable	
+6. AntShares.Asset.GetPrecision
+8. AntShares.Asset.GetOwner
+9. AntShares.Asset.GetAdmin
+10. AntShares.Asset.GetIssuer
+* 合约类 API
+1. AntShares.Contract.GetScript
+* 此类 API 会对智能合约的状态进行修改
+1. AntShares.Validator.Register
+2. AntShares.Asset.Create
+3. AntShares.Asset.Renew
+4. AntShares.Contract.Create
+5. AntShares.Contract.Migrate
+6. AntShares.Contract.Destroy
+7. AntShares.Contract.GetStorageContext
