@@ -26,14 +26,14 @@
 3. Storage.Get(Storage.CurrentContext, key);
 ## 链上服务
 * 从区块链查询数据的 API
-1. AntShares.Blockchain.GetHeight
-2. AntShares.Blockchain.GetHeader
-3. AntShares.Blockchain.GetBlock
-4. AntShares.Blockchain.GetTransaction
-5. AntShares.Blockchain.GetAccount
-6. AntShares.Blockchain.GetValidators
-7. AntShares.Blockchain.GetAsset
-8. AntShares.Blockchain.GetContract
+1. 获得当前区块高度
+2. 根据区块高度或区块Hash，获取区块头信息
+3. 通过区块高度或区块Hash，获取区块信息
+4. 交易ID，获取交易
+5. 合约脚本的散列来获得一个账户
+6. 获得共识人的公钥
+7. 根据资产ID 查找资产
+8. 据合约散列获取合约内容
 * 区块类 API：
 1. AntShares.Header.GetHash
 2. AntShares.Header.GetVersion
