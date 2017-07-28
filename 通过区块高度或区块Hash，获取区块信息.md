@@ -6,10 +6,10 @@ class A : FunctionCode
 {
     public static object Main() 
     {
-            uint height = Blockchain.GetHeight();        //ok
-            Header head = Blockchain.GetHeader(height);   //ok
-            byte[] headHash = head.Hash;                  //
-            Block block = Blockchain.GetBlock(headHash);  // ok
+            uint height = Blockchain.GetHeight();        
+            Header head = Blockchain.GetHeader(height);  
+            byte[] headHash = head.Hash;                  
+            Block block = Blockchain.GetBlock(headHash);  
             return block;
     }
 }
