@@ -34,17 +34,17 @@
 6. 获得共识人的公钥
 7. 根据资产ID 查找资产
 8. 据合约散列获取合约内容
-* 区块类 API：
-1. AntShares.Header.GetHash
-2. AntShares.Header.GetVersion
-3. AntShares.Header.GetPrevHash
-4. AntShares.Header.GetMerkleRoot
-5. AntShares.Header.GetTimestamp
-6. AntShares.Header.GetConsensusData
-7. AntShares.Header.GetNextConsensus
-8. AntShares.Block.GetTransactionCount
-9. AntShares.Block.GetTransactions
-10. AntShares.Block.GetTransaction
+###  查询区块头信息：
+1. 获得该区块的散列
+2. 获得区块版本号
+3. 获得前一个区块的散列
+4. 获得该区块中所有交易的 MerkleTree的根
+5. 获得区块的时间戳
+6. 获得该区块的共识数据
+7. 获得下一个记账合约的散列值
+8. 获得当前区块中交易的数量
+9. 获得当前区块中所有的交易
+10. 获得当前区块中指定的交易
 * 交易类 API：
 1. AntShares.Transaction.GetHash
 2. AntShares.Transaction.GetType
