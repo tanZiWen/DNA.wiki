@@ -26,9 +26,9 @@
 3. Storage.Get(Storage.CurrentContext, key);
 ## 链上服务
 ### 查询区块信息
-1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a>
-2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a>
-3.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">通过区块高度或区块Hash，获取区块信息 </a>
+<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a></p>
+<p>2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a></p>
+<p>3.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">通过区块高度或区块Hash，获取区块信息 </a></p>
 4. 交易ID，获取交易
 5. 合约脚本的散列来获得一个账户
 6. 获得共识人的公钥
