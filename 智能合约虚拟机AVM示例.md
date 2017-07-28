@@ -24,7 +24,7 @@
 1. Storage.Delete(Storage.CurrentContext, key);
 2. Storage.Put(Storage.CurrentContext, key, value);
 3. Storage.Get(Storage.CurrentContext, key);
-## 服务接口
+## 链上服务
 * 从区块链查询数据的 API
 1. AntShares.Blockchain.GetHeight
 2. AntShares.Blockchain.GetHeader
