@@ -45,7 +45,7 @@
 8. 获得当前区块中交易的数量
 9. 获得当前区块中所有的交易
 10. 获得当前区块中指定的交易
-* 交易类 API：
+### 查询交易信息：
 1. AntShares.Transaction.GetHash
 2. AntShares.Transaction.GetType
 3. AntShares.Transaction.GetAttributes
