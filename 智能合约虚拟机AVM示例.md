@@ -25,7 +25,7 @@
 2. Storage.Put(Storage.CurrentContext, key, value);
 3. Storage.Get(Storage.CurrentContext, key);
 ## 链上服务
-### 查询区块信息
+<h3>查询区块信息</h3>
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a></p>
 <p>2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a></p>
 <p>3.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">通过区块高度或区块Hash，获取区块信息 </a></p>
@@ -34,7 +34,7 @@
 <p>6. 获得共识人的公钥</p>
 <p>7. 根据资产ID 查找资产</p>
 <p>8. 据合约散列获取合约内容</p>
-###  查询区块头信息：</p>
+<h3>查询区块头信息：</h3>
 <p>1. 获得该区块的散列</p>
 <p>2. 获得区块版本号</p>
 <p>3. 获得前一个区块的散列</p>
@@ -45,7 +45,7 @@
 <p>8. 获得当前区块中交易的数量</p>
 <p>9. 获得当前区块中所有的交易</p>
 <p>10. 获得当前区块中指定的交易</p>
-### 查询交易信息：
+<h3>查询交易信息：</h3>
 <p>1. AntShares.Transaction.GetHash</p>
 <p>2. AntShares.Transaction.GetType</p>
 <p>3. AntShares.Transaction.GetAttributes</p>
@@ -59,10 +59,10 @@
 <p>11. AntShares.Output.GetAssetId</p>
 <p>12. AntShares.Output.GetValue</p>
 <p>13. AntShares.Output.GetScriptHash</p>
-* 账户类 API：
+<h3>账户类 API：</h3>
 <p>1. AntShares.Account.GetScriptHash</p>
 <p>2. AntShares.Account.GetBalance</p>
-* 资产类 API：
+<h3>资产类 API：</h3>
 <p>1. AntShares.Asset.GetAssetId</p>
 <p>2. AntShares.Asset.GetAssetType</p>
 <p>3. AntShares.Asset.GetAssetType</p>
@@ -72,9 +72,9 @@
 <p>8. AntShares.Asset.GetOwner</p>
 <p>9. AntShares.Asset.GetAdmin</p>
 <p>10. AntShares.Asset.GetIssuer</p>
-* 合约类 API
+<h3>合约类 API</h3>
 <p>1. AntShares.Contract.GetScript</p>
-* 此类 API 会对智能合约的状态进行修改
+<h3>此类 API 会对智能合约的状态进行修改</h3>
 <p>1. AntShares.Validator.Register</p>
 <p>2. AntShares.Asset.Create</p>
 <p>3. AntShares.Asset.Renew</p>
