@@ -25,7 +25,7 @@
 2. Storage.Put(Storage.CurrentContext, key, value);
 3. Storage.Get(Storage.CurrentContext, key);
 ## 链上服务
-* 从区块链查询数据的 API
+### 查询区块信息
 1. 获得当前区块高度
 2. 根据区块高度或区块Hash，获取区块头信息
 3. 通过区块高度或区块Hash，获取区块信息
