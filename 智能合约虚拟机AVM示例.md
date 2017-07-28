@@ -26,7 +26,7 @@
 3. Storage.Get(Storage.CurrentContext, key);
 ## 链上服务
 ### 查询区块信息
-1. 获得当前区块高度
+1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a> 
 2. 根据区块高度或区块Hash，获取区块头信息
 3. 通过区块高度或区块Hash，获取区块信息
 4. 交易ID，获取交易
