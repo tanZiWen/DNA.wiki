@@ -2,6 +2,7 @@
 1. Boolean
 2. Integer
 3. String
+4. Json
 ## 逻辑运算
 1.  <a href="https://github.com/tanZiWen/DNA/wiki/%E5%8A%A0%E6%B3%95">加法 </a>
 2.  <a href="https://github.com/tanZiWen/DNA/wiki/%E5%87%8F%E6%B3%95">减法 </a>
