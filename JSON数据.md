@@ -8,6 +8,7 @@ namespace NeoContract2
 {
     public class Contract1 : FunctionCode
     {
+        //string数组转string
         public static string Strcat(string[] list)
         {
             string str = "";
@@ -17,6 +18,7 @@ namespace NeoContract2
             }
             return str;
         }
+        //int转string
         public static string IntTostring(int input)
         {
             int tmp = input;
@@ -44,6 +46,7 @@ namespace NeoContract2
             str = str + last;
             return str;
         }
+        //byte数组转hex string
         public static string BytesToHexStr(byte[] bys)
         {
             int highByte, lowByte;
@@ -74,18 +77,21 @@ namespace NeoContract2
             }
             return str;
         }
+        //拼接value为string的json元素
         public static string ToStringItem(string key, string val)
         {
             string dQuot = "\"";
             string[] strList = { dQuot, key, dQuot, ":", dQuot, val, dQuot };
             return Strcat(strList);
         }
+        //拼接value为json的json元素
         public static string ToJsonItem(string key, string val)
         {
             string dQuot = "\"";
             string[] strList = { dQuot, key, dQuot, ":", val };
             return Strcat(strList);
         }
+        //拼接value为json array的json元素
         public static string ToJsonArrayItem(string key, string[] list)
         {
             string str = "";
@@ -99,12 +105,14 @@ namespace NeoContract2
             string[] strList = { dQuot, key, dQuot, ":", "[", str, "]" };
             return Strcat(strList);
         }
+        //拼接value为int的json元素
         public static string ToIntItem(string key, int val)
         {
             string dQuot = "\"";
             string[] strList = { dQuot, key, dQuot, ":", IntTostring(val) };
             return Strcat(strList);
         }
+        //拼接value为byte的json元素
         public static string ToByteItem(string key, byte b)
         {
             string dQuot = "\"";
@@ -112,13 +120,14 @@ namespace NeoContract2
             string[] strList = { dQuot, key, dQuot, ":", IntTostring(val) };
             return Strcat(strList);
         }
-
+        //拼接value为byte数组的json元素
         public static string ToByteArrayItem(string key, byte[] bys)
         {
             string dQuot = "\"";
             string[] strList = { dQuot, key, dQuot, ":", dQuot , BytesToHexStr(bys), dQuot };
             return Strcat(strList);
         }
+        //拼接value为布尔的json元素
         public static string ToBoolItem(string key, bool b)
         {
             string dQuot = "\"";
