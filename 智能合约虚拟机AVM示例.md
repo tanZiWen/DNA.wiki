@@ -28,7 +28,7 @@
 ## 链上服务
 <h3>查询区块信息</h3>
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a></p>
-<p>2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a></p>
+<p>2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6%E6%88%96%E5%8C%BA%E5%9D%97Hash%EF%BC%8C%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a></p>
 <p>3.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E4%BF%A1%E6%81%AF">通过区块高度或区块Hash，获取区块信息 </a></p>
 <p>4. <a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E4%BA%A4%E6%98%93ID%EF%BC%8C%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93
 ">交易ID，获取交易 </a></p>
