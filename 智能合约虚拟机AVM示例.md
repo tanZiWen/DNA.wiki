@@ -36,21 +36,10 @@
 <p>7. 根据资产ID 查找资产</p>
 <p>8. 据合约散列获取合约内容</p>
 <h3>查询区块头信息：</h3>
-<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得该区块头信息 </a> </p>
+<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
-<p>1. AntShares.Transaction.GetHash</p>
-<p>2. AntShares.Transaction.GetType</p>
-<p>3. AntShares.Transaction.GetAttributes</p>
-<p>4. AntShares.Transaction.GetInputs</p>
-<p>5. AntShares.Transaction.GetOutputs</p>
-<p>6. AntShares.Transaction.GetReferences</p>
-<p>7. AntShares.Attribute.GetUsage</p>
-<p>8. AntShares.Attribute.GetData</p>
-<p>9. AntShares.Input.GetHash</p>
-<p>10. AntShares.Input.GetIndex</p>
-<p>11. AntShares.Output.GetAssetId</p>
-<p>12. AntShares.Output.GetValue</p>
-<p>13. AntShares.Output.GetScriptHash</p>
+<p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E4%BF%A1%E6%81%AF">获得交易信息 </a> </p>
+
 <h3>账户类 API：</h3>
 <p>1. AntShares.Account.GetScriptHash</p>
 <p>2. AntShares.Account.GetBalance</p>
