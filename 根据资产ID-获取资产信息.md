@@ -72,7 +72,7 @@ class A : FunctionCode
 
             //Asset newAsset = Asset.Create(assetType, "name-vm", amount, precision, owner, admin, issuer);
 
-            return "";
+            return Strcat(list);
         }
         public static string Strcat(string[] list)
         {
