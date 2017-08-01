@@ -36,7 +36,7 @@
 <p>7. 根据资产ID 查找资产</p>
 <p>8. 据合约散列获取合约内容</p>
 <h3>查询区块头信息：</h3>
-<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得该区块头信息 </a> </p>
+<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得该区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
 <p>1. AntShares.Transaction.GetHash</p>
 <p>2. AntShares.Transaction.GetType</p>
