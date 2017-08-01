@@ -36,16 +36,7 @@
 <p>7. 根据资产ID 查找资产</p>
 <p>8. 据合约散列获取合约内容</p>
 <h3>查询区块头信息：</h3>
-<p>1. 获得该区块的散列</p>
-<p>2. 获得区块版本号</p>
-<p>3. 获得前一个区块的散列</p>
-<p>4. 获得该区块中所有交易的 MerkleTree的根</p>
-<p>5. 获得区块的时间戳</p>
-<p>6. 获得该区块的共识数据</p>
-<p>7. 获得下一个记账合约的散列值</p>
-<p>8. 获得当前区块中交易的数量</p>
-<p>9. 获得当前区块中所有的交易</p>
-<p>10. 获得当前区块中指定的交易</p>
+<p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得该区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
 <p>1. AntShares.Transaction.GetHash</p>
 <p>2. AntShares.Transaction.GetType</p>
