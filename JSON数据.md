@@ -60,7 +60,7 @@ namespace NeoContract2
 
                 if (highByte > 0x39)
                 {
-                    int var = highByte + 7;
+                    int var = highByte + 0x27;
                     str = str + var;
                 }
                 else
@@ -69,7 +69,7 @@ namespace NeoContract2
                 lowByte += 0x30;
                 if (lowByte > 0x39)
                 {
-                    int val = lowByte + 0x07;
+                    int val = lowByte + 0x27;
                     str = str + val;
                 }
                 else
