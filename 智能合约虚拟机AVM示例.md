@@ -31,10 +31,9 @@
 <p>2.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">根据区块高度或区块Hash，获取区块头信息 </a></p>
 <p>3.<a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E9%AB%98%E5%BA%A6%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">通过区块高度或区块Hash，获取区块信息 </a></p>
 <p>4. 交易ID，获取交易</p>
-<p>5. 合约脚本的散列来获得一个账户</p>
-<p>6. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%85%B1%E8%AF%86%E4%BA%BA%E5%85%AC%E9%92%A5">获得共识人的公钥 </a></p>
-<p>7. 根据资产ID 查找资产</p>
-<p>8. 据合约散列获取合约内容</p>
+<p>5. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%85%B1%E8%AF%86%E4%BA%BA%E5%85%AC%E9%92%A5">获得共识人的公钥 </a></p>
+<p>6. 根据资产ID 查找资产</p>
+<p>7. 据合约散列获取合约内容</p>
 <h3>查询区块头信息：</h3>
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
