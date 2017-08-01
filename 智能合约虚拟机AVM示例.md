@@ -39,10 +39,8 @@
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
 <p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E4%BF%A1%E6%81%AF">获得交易信息 </a> </p>
-
 <h3>账户类 API：</h3>
-<p>1. AntShares.Account.GetScriptHash</p>
-<p>2. AntShares.Account.GetBalance</p>
+<p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E8%B4%A6%E6%88%B7%E4%BF%A1%E6%81%AF">获得账户信息 </a></p>
 <h3>资产类 API：</h3>
 <p>1. AntShares.Asset.GetAssetId</p>
 <p>2. AntShares.Asset.GetAssetType</p>
