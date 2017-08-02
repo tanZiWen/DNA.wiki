@@ -40,7 +40,8 @@
 <h3>查询交易信息：</h3>
 <p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E4%BF%A1%E6%81%AF">获得交易信息 </a> </p>
 <h3>账户类 API：</h3>
-<p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E8%B4%A6%E6%88%B7%E4%BF%A1%E6%81%AF">获得账户信息 </a></p>
+<p>1. <a href="https://github.com/tanZiWen/DNA/wiki/%E6%8D%AE%E5%90%88%E7%BA%A6%E6%95%A3%E5%88%97%E8%8E%B7%E5%8F%96%E5%90%88%E7%BA%A6%E5%86%85%E5%AE%B9
+">获得账户信息 </a></p>
 <h3>资产类 API：</h3>
 <p>1. AntShares.Asset.GetAssetId</p>
 <p>2. AntShares.Asset.GetAssetType</p>
