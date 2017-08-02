@@ -34,7 +34,6 @@
 ">交易ID，获取交易 </a></p>
 <p>5. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%85%B1%E8%AF%86%E4%BA%BA%E5%85%AC%E9%92%A5">获得共识人的公钥 </a></p>
 <p>6.  <a href="https://github.com/tanZiWen/DNA/wiki/%E6%A0%B9%E6%8D%AE%E8%B5%84%E4%BA%A7ID-%E8%8E%B7%E5%8F%96%E8%B5%84%E4%BA%A7%E4%BF%A1%E6%81%AF">根据资产ID 获取资产信息 </a></p>
-<p>7. <a href="https://github.com/tanZiWen/DNA/wiki/%E6%8D%AE%E5%90%88%E7%BA%A6%E6%95%A3%E5%88%97%E8%8E%B7%E5%8F%96%E5%90%88%E7%BA%A6%E5%86%85%E5%AE%B9">据合约散列获取合约内容 </a></p>
 <h3>查询区块头信息：</h3>
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%8F%96%E5%8C%BA%E5%9D%97%E5%A4%B4%E4%BF%A1%E6%81%AF">获得区块头信息 </a> </p>
 <h3>查询交易信息：</h3>
@@ -53,7 +52,7 @@
 <p>9. AntShares.Asset.GetAdmin</p>
 <p>10. AntShares.Asset.GetIssuer</p>
 <h3>合约类 API</h3>
-<p>1. AntShares.Contract.GetScript</p>
+<p>1.  <a href="https://github.com/tanZiWen/DNA/wiki/%E6%8D%AE%E5%90%88%E7%BA%A6%E6%95%A3%E5%88%97%E8%8E%B7%E5%8F%96%E5%90%88%E7%BA%A6%E5%86%85%E5%AE%B9">据合约散列获取合约内容 </a></p>
 <h3>此类 API 会对智能合约的状态进行修改</h3>
 <p>1. AntShares.Validator.Register</p>
 <p>2. AntShares.Asset.Create</p>
