@@ -55,7 +55,7 @@
 <p>1.  <a href="https://github.com/tanZiWen/DNA/wiki/%E6%8D%AE%E5%90%88%E7%BA%A6%E6%95%A3%E5%88%97%E8%8E%B7%E5%8F%96%E5%90%88%E7%BA%A6%E5%86%85%E5%AE%B9">据合约散列获取合约内容 </a></p>
 <h3>此类 API 会对智能合约的状态进行修改</h3>
 <p>1. AntShares.Validator.Register</p>
-<p>2. AntShares.Asset.Create</p>
+<p>2. <a href="https://github.com/tanZiWen/DNA/wiki/%E6%8D%AE%E5%90%88%E7%BA%A6%E6%95%A3%E5%88%97%E8%8E%B7%E5%8F%96%E5%90%88%E7%BA%A6%E5%86%85%E5%AE%B9">创建资产 </a></p>
 <p>3. AntShares.Asset.Renew</p>
 <p>4. AntShares.Contract.Create</p>
 <p>5. AntShares.Contract.Migrate</p>
