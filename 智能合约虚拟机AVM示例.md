@@ -3,6 +3,9 @@
 2. Integer
 3. String
 4. <a href="https://github.com/tanZiWen/DNA/wiki/JSON%E6%95%B0%E6%8D%AE">Json </a>
+5. <a href="https://github.com/tanZiWen/DNA/wiki/hex-string%E8%BD%ACbyte%E6%95%B0%E7%BB%84
+">Hex String转byte数组 </a>
+
 ## 逻辑运算
 1.  <a href="https://github.com/tanZiWen/DNA/wiki/%E5%8A%A0%E6%B3%95">加法 </a>
 2.  <a href="https://github.com/tanZiWen/DNA/wiki/%E5%87%8F%E6%B3%95">减法 </a>
