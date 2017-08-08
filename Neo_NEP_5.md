@@ -1,4 +1,5 @@
-<pre><code>using Neo.SmartContract.Framework;
+<pre><code>
+using Neo.SmartContract.Framework;
 using Neo.SmartContract.Framework.Services.Neo;
 using System;
 using System.Numerics;
@@ -60,13 +61,13 @@ namespace Neo_NEP_5
             BigInteger n_to_value = BytesToInt(to_value) + value;
             Storage.Put(Storage.CurrentContext, from, IntToBytes(n_from_value));
             Storage.Put(Storage.CurrentContext, to, IntToBytes(n_to_value));
-            Transfer(from, to, value);
+            Transfer(args);
             return true;
         }
 
-        private static void Transfer(byte[] _from, byte[] _to, BigInteger value)
+        private static void Transfer(object[] args)
         {
-            Runtime.Notify(_from, _to, value);
+            Runtime.Notify(args);
         }
 
         private static BigInteger balanceOf(object[] args)
@@ -95,4 +96,6 @@ namespace Neo_NEP_5
             return buffer;
         }
     }
-}</pre></code>
+}
+
+</pre></code>
