@@ -4,9 +4,9 @@ using Neo.SmartContract.Framework.Services.Neo;
 using System;
 using System.Numerics;
 
-namespace Neo_NEP_5
+namespace NEO_NEP_5
 {
-    public class Neo_NEP_5 : FunctionCode
+    public class NEO_NEP_5 : FunctionCode
     {
         public static Object Main(string operation, params object[] args)
         {
