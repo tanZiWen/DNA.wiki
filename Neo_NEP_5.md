@@ -21,7 +21,7 @@ namespace NEO_NEP_5
                 case "transfer":
                     return transfer(args);
                 case "balanceOf":
-                    return balanceOf(args);
+                    return balanceOf();
                 case "decimals":
                     return decimals();
                 default:
@@ -70,9 +70,8 @@ namespace NEO_NEP_5
             Runtime.Notify(args);
         }
 
-        private static BigInteger balanceOf(object[] args)
+        private static BigInteger balanceOf()
         {
-            if (args.Length != 1) return 0;
             byte[] address = (byte[])args[0];
             byte[] balance = Storage.Get(Storage.CurrentContext, address);
             return BytesToInt(balance);
