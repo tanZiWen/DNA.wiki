@@ -48,7 +48,7 @@ namespace NEO_NEP_5
 
         private static bool transfer(object[] args)
         {
-            if (args.Length < 3) return false;
+            if (args.Length != 3) return false;
             byte[] from = (byte[])args[0];
             if (!Runtime.CheckWitness(from)) return false;
             byte[] to = (byte[])args[1];
@@ -72,7 +72,7 @@ namespace NEO_NEP_5
 
         private static BigInteger balanceOf(object[] args)
         {
-            if (args.Length < 1) return 0;
+            if (args.Length != 1) return 0;
             byte[] address = (byte[])args[0];
             byte[] balance = Storage.Get(Storage.CurrentContext, address);
             return BytesToInt(balance);
