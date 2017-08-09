@@ -52,7 +52,7 @@ namespace NEO_NEP_5
             byte[] from = (byte[])args[0];
             if (!Runtime.CheckWitness(from)) return false;
             byte[] to = (byte[])args[1];
-            BigInteger value = BytesToInt((byte[])args[2]);
+            BigInteger value = (BigInteger)args[2];
             if (value < 0) return false;
             byte[] from_value = Storage.Get(Storage.CurrentContext, from);
             byte[] to_value = Storage.Get(Storage.CurrentContext, to);
