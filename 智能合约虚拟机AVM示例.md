@@ -7,6 +7,7 @@
 6. <a href="https://github.com/tanZiWen/DNA/wiki/byte%E8%BD%AChex-string">byte数组转Hex String</a>
 7. <a href="https://github.com/tanZiWen/DNA/wiki/Byte%E6%95%B0%E7%BB%84%E8%BD%ACBigInteger">byte数组转BigInterger</a>
 8. <a href="https://github.com/tanZiWen/DNA/wiki/Byte%E6%95%B0%E7%BB%84%E8%BD%ACString">byte数组转String</a>
+9. <a href="https://github.com/tanZiWen/DNA/wiki/String%E8%BD%ACByte%E6%95%B0%E7%BB%84">String转Byte数组</a>
 
 ## 逻辑运算
 1.  <a href="https://github.com/tanZiWen/DNA/wiki/%E5%8A%A0%E6%B3%95">加法 </a>
