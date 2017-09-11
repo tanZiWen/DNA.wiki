@@ -25,9 +25,8 @@
 16. 与
 17. 非
 ## 存储
-1. Storage.Delete(Storage.CurrentContext, key);
-2. Storage.Put(Storage.CurrentContext, key, value);
-3. Storage.Get(Storage.CurrentContext, key);
+1. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%AD%98%E5%82%A8Put-And-Get">存储Put And Get </a> 
+2.  
 ## 链上服务
 <h3>查询区块信息</h3>
 <p>1.<a href="https://github.com/tanZiWen/DNA/wiki/%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E5%8C%BA%E5%9D%97%E9%AB%98%E5%BA%A6">获得当前区块高度 </a></p>
