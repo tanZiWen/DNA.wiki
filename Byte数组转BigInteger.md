@@ -3,7 +3,7 @@ using Neo.SmartContract.Framework;
 using Neo.SmartContract.Framework.Services.Neo;
 using System.Numerics;
 
-public class HelloWorld : FunctionCode
+public class HelloWorld : SmartContract
 {
     public static BigInteger Main()
     {
