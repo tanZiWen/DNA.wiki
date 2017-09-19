@@ -24,7 +24,7 @@
 11. <a href="https://github.com/tanZiWen/DNA/wiki/%E4%B8%8D%E7%AD%89%E4%BA%8E">不等于 </a> 
 12. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%8F%96%E5%8F%8D">取反 </a>
 13. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%87%AA%E5%A2%9E">自增 </a>
-14. 自减
+14. <a href="https://github.com/tanZiWen/DNA/wiki/%E8%87%AA%E5%87%8F">自减 </a>
 15. 或
 16. 与
 17. 非
