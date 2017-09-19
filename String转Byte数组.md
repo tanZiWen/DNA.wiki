@@ -2,7 +2,7 @@
 using Neo.SmartContract.Framework;
 using Neo.SmartContract.Framework.Services.Neo;
 
-public class HelloWorld : FunctionCode
+public class HelloWorld : SmartContract
 {
     public static byte[] Main()
     {
