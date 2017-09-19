@@ -22,7 +22,7 @@
 9. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%B0%8F%E4%BA%8E%E7%AD%89%E4%BA%8E">大于等于 </a>
 10. <a href="https://github.com/tanZiWen/DNA/wiki/%E7%AD%89%E4%BA%8E">等于 </a> 
 11. <a href="https://github.com/tanZiWen/DNA/wiki/%E4%B8%8D%E7%AD%89%E4%BA%8E">不等于 </a> 
-12. <a href="https://github.com/tanZiWen/DNA/wiki/%E4%B8%8D%E7%AD%89%E4%BA%8E">取反 </a>
+12. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%8F%96%E5%8F%8D">取反 </a>
 13. 自增
 14. 自减
 15. 或
