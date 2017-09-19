@@ -1,7 +1,7 @@
 <pre><code>using Neo.SmartContract.Framework;
 using Neo.SmartContract.Framework.Services.Neo;
 
-class A : FunctionCode
+class A : SmartContract
 {
     public static string Main() 
     {
