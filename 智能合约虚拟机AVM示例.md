@@ -1,5 +1,5 @@
 ## 基本类型
-1. Boolean
+1. <a href="https://github.com/tanZiWen/DNA/wiki/Boolean">Boolean </a>
 2. Integer
 3. String
 4. <a href="https://github.com/tanZiWen/DNA/wiki/JSON%E6%95%B0%E6%8D%AE">Json </a>
