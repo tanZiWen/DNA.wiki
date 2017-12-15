@@ -28,6 +28,15 @@
 15. 或
 16. 与
 17. 非
+18. 最大值
+19. 最小值
+20. 左移位
+21. 右移位
+22. 数组合并
+23. 取数组某个元素
+24. 数组长度
+25. 数组子集
+26. 绝对值
 ## 存储
 1. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%AD%98%E5%82%A8Put-And-Get">存储Put And Get </a> 
 2. <a href="https://github.com/tanZiWen/DNA/wiki/%E5%AD%98%E5%82%A8-Put%E3%80%81Delete%E3%80%81Get">存储Put、Delete、Get </a>   
